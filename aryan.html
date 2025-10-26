@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Work - Aryan Vishay Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0ff, #f0f, #0ff);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #fff;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: rgba(0,0,0,0.6);
+      box-shadow: 0 0 20px #0ff, 0 0 40px #f0f;
+    }
+
+    header h1 {
+      font-size: 3em;
+      text-shadow: 0 0 5px #0ff, 0 0 10px #f0f, 0 0 20px #0ff;
+      margin: 0;
+    }
+
+    .view-details {
+      display: inline-block;
+      margin: 10px 10px;
+      padding: 10px 20px;
+      background-color: #0ff;
+      color: #000;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      box-shadow: 0 0 5px #0ff, 0 0 10px #f0f inset;
+      transition: 0.3s;
+    }
+
+    .view-details:hover {
+      background-color: #f0f;
+      box-shadow: 0 0 10px #f0f, 0 0 20px #0ff inset;
+      color: #000;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section h2 {
+      font-size: 2em;
+      text-shadow: 0 0 5px #0ff, 0 0 10px #f0f;
+      border-bottom: 2px solid #0ff;
+      display: inline-block;
+      margin-bottom: 30px;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .project-card {
+      background-color: rgba(0,0,0,0.5);
+      border: 2px solid #0ff;
+      border-radius: 15px;
+      padding: 20px;
+      width: calc(50% - 20px);
+      box-sizing: border-box;
+      box-shadow: 0 0 10px #0ff, 0 0 20px #f0f inset;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px #f0f, 0 0 40px #0ff inset;
+    }
+
+    .project-card h3 {
+      margin-top: 0;
+      color: #0ff;
+      text-shadow: 0 0 5px #0ff, 0 0 10px #f0f;
+    }
+
+    .project-card p {
+      margin: 10px 0;
+      color: #fff;
+    }
+
+    .project-card a {
+      text-decoration: none;
+      color: #000;
+      background-color: #0ff;
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-weight: bold;
+      text-shadow: 0 0 5px #0ff;
+      box-shadow: 0 0 5px #0ff, 0 0 10px #f0f inset;
+      transition: 0.3s;
+    }
+
+    .project-card a:hover {
+      background-color: #f0f;
+      box-shadow: 0 0 10px #f0f, 0 0 20px #0ff inset;
+      color: #000;
+    }
+
+    @media screen and (max-width: 768px) {
+      .project-card { width: 100%; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Work</h1>
+    <a href="#finance-list" class="view-details">View Financial Models</a>
+    <a href="#sop-list" class="view-details">View SOP Development</a>
+    <a href="#ai-list" class="view-details">View AI Chatbots</a>
+    <a href="#python-list" class="view-details">View Python Projects</a>
+  </header>
+
+  <!-- Financial Models -->
+  <section class="section" id="finance-list">
+    <h2>Financial Models</h2>
+    <div class="projects"></div>
+  </section>
+
+  <!-- SOP Development -->
+  <section class="section" id="sop-list">
+    <h2>SOP Development</h2>
+    <div
+
+
+
